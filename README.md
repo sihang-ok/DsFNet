@@ -8,10 +8,6 @@ Jing Li<sup>1,2</sup> · Sihang Zhao<sup>1,2</sup> · Haoyang Wang<sup>1,2</sup>
 <sup>2</sup>The Hinton Institute of Spatiotemporal Artificial Intelligence<br>
 <sup>3</sup>Department of Biomedical Engineering, Hefei University of Technology
 
-[![AAAI 2027](https://img.shields.io/badge/AAAI--2027-Accepted-2D6A4F?style=for-the-badge)](#publication)
-[![Code](https://img.shields.io/badge/Code-Coming%20Soon-gray?style=for-the-badge)](#publication)
-
-**The extended version and source code will be released soon.**
 
 </div>
 
@@ -30,7 +26,7 @@ DsFNet formulates SAR despeckling and SAR-optical fusion as an iterative mutual-
 
 ## Publication
 
-This paper has been accepted by **AAAI-2027**. The extended version and implementation will be made publicly available soon.
+🎉：This paper has been accepted by **AAAI-2027**. The extended version and implementation will be made publicly available soon.
 
 ## Citation
 
