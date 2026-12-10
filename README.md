@@ -1,3 +1,5 @@
+<div align="center">
+
 # DsFNet: Despeckling-Aware Mutual Promotion for SAR-Optical Image Fusion
 
 Jing Li<sup>1,2</sup> · Sihang Zhao<sup>1,2</sup> · Haoyang Wang<sup>1,2</sup> · Junyi Yan<sup>1,2</sup> · Yu Liu<sup>3,†</sup>
@@ -6,7 +8,12 @@ Jing Li<sup>1,2</sup> · Sihang Zhao<sup>1,2</sup> · Haoyang Wang<sup>1,2</sup>
 <sup>2</sup>The Hinton Institute of Spatiotemporal Artificial Intelligence<br>
 <sup>3</sup>Department of Biomedical Engineering, Hefei University of Technology
 
-**Accepted by AAAI-2027.** The extended version and code will be released soon.
+[![AAAI 2027](https://img.shields.io/badge/AAAI--2027-Accepted-2D6A4F?style=for-the-badge)](#publication)
+[![Code](https://img.shields.io/badge/Code-Coming%20Soon-gray?style=for-the-badge)](#publication)
+
+**The extended version and source code will be released soon.**
+
+</div>
 
 ## Abstract
 
@@ -14,11 +21,16 @@ Synthetic aperture radar (SAR) and optical image fusion aims to integrate SAR sc
 
 ## Overview
 
-DsFNet formulates SAR despeckling and SAR-optical fusion as an iterative mutual-promotion process. Fused representations guide SAR refinement in the log-wavelet domain, while confidence cues from refined SAR features regulate their injection into subsequent cross-modal fusion. This design aims to suppress speckle while retaining scattering structures that are useful for fusion.
+<div align="center">
+  <img src="assets/dsfnet_overview.jpg" alt="Overview of the DsFNet architecture" width="100%">
+  <p><em>Overview of DsFNet. Fusion representations guide SAR refinement, while confidence-aware SAR features support subsequent SAR-optical fusion.</em></p>
+</div>
+
+DsFNet formulates SAR despeckling and SAR-optical fusion as an iterative mutual-promotion process. In the log-wavelet domain, the Mutual Promotion Denoiser Module (MPDM) refines SAR features: low-frequency structures are modeled with fusion-guided modulation and directional Mamba context modeling, while high-frequency speckle-sensitive responses are adaptively suppressed. The Confidence-Guided Fusion Module (CGFM) estimates SAR confidence and regulates cross-modal feature injection to preserve reliable scattering cues.
 
 ## Publication
 
-This work has been accepted by the AAAI-2027 conference. The extended version and implementation will be made publicly available soon.
+This paper has been accepted by **AAAI-2027**. The extended version and implementation will be made publicly available soon.
 
 ## Citation
 
