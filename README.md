@@ -15,28 +15,14 @@
 
 <p align="center">
   <sup>1</sup>&nbsp;School of Geospatial Artificial Intelligence, East&nbsp;China&nbsp;Normal&nbsp;University<br>
-  <sup>2</sup>&nbsp;The Hinton Institute of Spatiotemporal&nbsp;Artificial&nbsp;Intelligence<br>
+  <sup>2</sup>&nbsp;The Hinton Institute of Spatiotemporal&nbsp;Artificial&nbsp;Intelligence, East&nbsp;China&nbsp;Normal&nbsp;University<br>
   <sup>3</sup>&nbsp;Department of Biomedical Engineering, Hefei&nbsp;University&nbsp;of&nbsp;Technology<br>
   <sub><em>† Corresponding author</em></sub>
 </p>
 
-<p align="center">
-  <a href="#method"><img src="assets/icons/method.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Method</a>
-  &emsp;
-  <a href="#results"><img src="assets/icons/results.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Results</a>
-  &emsp;
-  <a href="#publication"><img src="assets/icons/publication.svg" width="18" height="18" align="absmiddle" alt="">&nbsp;Publication</a>
-</p>
-
 ## Abstract
 
-Synthetic aperture radar (SAR) and optical image fusion aims to integrate SAR scattering structures with optical spectral and texture information. However, SAR observations are inherently degraded by multiplicative speckle, making the acquisition of reliable SAR representations a prerequisite for effective fusion. Existing deep fusion methods insufficiently model SAR speckle, which can transmit noisy SAR responses into fused representations. Sequential despeckle-then-fuse pipelines alleviate speckle but optimize restoration independently of fusion, potentially attenuating subtle yet fusion-relevant scattering structures.
-
-To address these issues, we propose **DsFNet**, an iterative mutual promotion framework for fusion-oriented SAR despeckling and SAR-optical image fusion. DsFNet couples the two low-level processes by using fused representations to guide SAR refinement, while confidence cues from refined SAR features improve subsequent fusion.
-
-SAR refinement is performed in the log-wavelet domain, where low-frequency components are enhanced through fusion-guided modulation and four-direction Mamba context modeling, while high-frequency speckle-sensitive coefficients are suppressed by KAN-parameterized adaptive shrinkage. To prevent unreliable SAR responses from dominating the SAR-optical fusion process, a confidence-guidance mechanism is further introduced to regulate SAR feature injection during cross-modal interaction.
-
-Experiments on three public SAR-optical benchmarks show that DsFNet improves fusion quality, preserves complementary structural cues, and benefits downstream semantic understanding.
+Synthetic aperture radar (SAR) and optical image fusion aims to integrate SAR scattering structures with optical spectral and texture information. However, SAR observations are inherently degraded by multiplicative speckle, making the acquisition of reliable SAR representations a prerequisite for effective fusion. Existing deep fusion methods insufficiently model SAR speckle, which can transmit noisy SAR responses into fused representations. Sequential despeckle-then-fuse pipelines alleviate speckle but optimize restoration independently of fusion, potentially attenuating subtle yet fusion-relevant scattering structures. To address these issues, we propose **DsFNet**, an iterative mutual promotion framework for fusion-oriented SAR despeckling and SAR-optical image fusion. DsFNet couples the two low-level processes by using fused representations to guide SAR refinement, while confidence cues from refined SAR features improve subsequent fusion. SAR refinement is performed in the log-wavelet domain, where low-frequency components are enhanced through fusion-guided modulation and four-direction Mamba context modeling, while high-frequency speckle-sensitive coefficients are suppressed by KAN-parameterized adaptive shrinkage. To prevent unreliable SAR responses from dominating the SAR-optical fusion process, a confidence-guidance mechanism is further introduced to regulate SAR feature injection during cross-modal interaction. Experiments on three public SAR-optical benchmarks show that DsFNet improves fusion quality, preserves complementary structural cues, and benefits downstream semantic understanding.
 
 ## Method
 
@@ -53,13 +39,28 @@ DsFNet alternates between SAR refinement and image fusion for **three iterations
 ## Results
 
 <p align="center">
-  <a href="assets/fusion.webp"><img src="assets/fusion.webp" width="740" alt="Optical input, SAR input and DsFNet output for a riverside city, a park with tennis courts and agricultural fields. The insets enlarge the same area in each column."></a><br>
+  <a href="assets/fusion.webp">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/fusion-mobile.webp">
+      <img src="assets/fusion.webp" width="100%" alt="Optical input, SAR input and DsFNet output for a riverside city, a park with tennis courts and agricultural fields. The insets enlarge the same area in each column.">
+    </picture>
+  </a><br>
   <em>WHU-OPT-SAR, OpenEarthMap-SAR and the high-resolution SAR-optical dataset, from top to bottom.</em>
 </p>
 
+<details>
+<summary><strong>Compare DsFNet with nine baselines</strong></summary>
+
 <p align="center">
-  <a href="assets/comparison.webp">View the full comparison with nine baseline methods ↗</a>
+  <a href="assets/comparison.webp">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/comparison-mobile.webp">
+      <img src="assets/comparison-grid.webp" width="100%" alt="Optical, SAR and DsFNet images alongside SIBA, DCEvo, TDFusion, CDTFusion, IS-Fusion, VSFF, Deno-IF, BASHVS and UniFusion results for each of the three datasets.">
+    </picture>
+  </a>
 </p>
+
+</details>
 
 ### Fusion quality
 
